@@ -23,15 +23,15 @@ This is a Wiki / tutorial / Walkthrough for a Minecraft Java Edition on 1.20.1 o
 
 what to do to get started in this modpack
 
-## Early Game
+### Early Game
 
 what to do in the Early Game
 
-## Mid Game
+### Mid Game
 
 what to do in Mid Game
 
-## Late Game
+### Late Game
 
 what to do in Late game
 
