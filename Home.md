@@ -3,7 +3,7 @@
 <p align="center">
 This is a Wiki / tutorial / Walkthrough for
 
-Outlandish Revelations:A Wythers Wonderland
+Outlandish Revelations: A Wythers Wonderland
 
 Minecraft Java Edition on 1.20.1 of Forge
 </p>
