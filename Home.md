@@ -6,13 +6,13 @@ This is a Wiki / tutorial / Walkthrough for a Minecraft Java Edition on 1.20.1 o
 
 - [Prerequisites](#prerequisites)
 - [Getting started](#getting-started)
+- [Early Game](#early-game)
+- [Mid Game](#mid-game)
+- [Late Game](#late-game)
 - [Exploration](#exploration)
   - [`Overworld`](#overworld)
   - [`The Nether`](#the-nether)
   - [`The End`](#the-end)
-- [Early Game](#early-game)
-- [Mid Game](#mid-game)
-- [Late Game](#late-game)
 
 ## Prerequisites
 
@@ -22,6 +22,18 @@ This is a Wiki / tutorial / Walkthrough for a Minecraft Java Edition on 1.20.1 o
 ## Getting started
 
 what to do to get started in this modpack
+
+## Early Game
+
+what to do in the Early Game
+
+## Mid Game
+
+what to do in Mid Game
+
+## Late Game
+
+what to do in Late game
 
 ## Exploration
 
@@ -36,15 +48,3 @@ What to do in the Nether
 ### `The End`
 
 What to do in the End
-
-## Early Game
-
-what to do in the Early Game
-
-## Mid Game
-
-what to do in Mid Game
-
-## Late Game
-
-what to do in Late game
