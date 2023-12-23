@@ -1,5 +1,5 @@
 # Outlandish Revelations WiKi
-
+![Outlandish Revelations](https://bisecthosting.com/images/CF/Outlandish_Revelations/BH_OR_header.webp)
 This is a Wiki / tutorial / Walkthrough for a Minecraft Java Edition on 1.20.1 of Forge
 
 **Table of content:**
