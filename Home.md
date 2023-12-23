@@ -1,6 +1,6 @@
 # Outlandish Revelations WiKi
 ![Outlandish Revelations](https://bisecthosting.com/images/CF/Outlandish_Revelations/BH_OR_header.webp)
-<p align=center>
+<p align="center">
 This is a Wiki / tutorial / Walkthrough for 
 Outlandish Revelations:A Wythers Wonderland 
 Minecraft Java Edition on 1.20.1 of Forge
