@@ -3,14 +3,13 @@
 ![Outlandish Revelations](https://bisecthosting.com/images/CF/Outlandish_Revelations/BH_OR_header.webp)
 
 <p align="center">
-
 This is a Wiki / tutorial / Walkthrough for
-
+<p align="center">
 Outlandish Revelations: A Wythers Wonderland
-
+<p align="center">
 Minecraft Java Edition on 1.20.1 of Forge
 
-</p>
+</p></p></p>
 
 **Table of content:**
 
