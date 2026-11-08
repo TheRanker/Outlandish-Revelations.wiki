@@ -1,59 +1,24 @@
-# Outlandish Revelations WiKi
-
 ![Outlandish Revelations](https://bisecthosting.com/images/CF/Outlandish_Revelations/BH_OR_header.webp)
 
-<p align="center">
-This is a Wiki / tutorial / Walkthrough for
-<p align="center">
-Outlandish Revelations: A Wythers Wonderland
-<p align="center">
-Minecraft Java Edition on 1.20.1 of Forge
+# Outlandish Revelations
 
-</p></p></p>
+*A Wythers Wonderworld · Minecraft 1.20.1 Forge · Pack version 6.0*
 
-**Table of content:**
+A good first day might end with a dry place to sleep, a tin deposit marked on the map, and a few spruce planks set aside for a workshop down the road. Give it time and that workshop of yours can turn into a GregTech factory. The people you meet along the way will give you plenty of reasons to leave it again.
 
-- [Prerequisites](#prerequisites)
-- [Getting started](#getting-started)
-  - [`Early Game`](#early-game)
-  - [`Mid Game`](#mid-game)
-  - [`Late Game`](#late-game)
-- [Exploration](#exploration)
-  - [`Overworld`](#overworld)
-  - [`The Nether`](#the-nether)
-  - [`The End`](#the-end)
-
-## Prerequisites
-
-- 6GB Ram, Legit Minecraft Account, Curseforge
-- PC that dont burn when you turn it on
+There are two journeys here. One takes you from Create and bronze steam machines into GregTech’s voltage tiers. The other is **The Unfinished Promise**, a story about twelve people who helped a researcher called The Ranker and are still waiting on the help he promised them. You can follow both as you play.
 
 ## Getting started
 
-what to do to get started in this modpack
-
-### `Early Game`
-
-what to do in the Early Game
-
-### `Mid Game`
-
-what to do in Mid Game
-
-### `Late Game`
-
-what to do in Late game
+- [Your first days](https://github.com/TheRanker/Outlandish-Revelations/wiki/Getting-Started) covers installing 6.0, finding your footing, and choosing a first project.
+- [From workshop to factory](https://github.com/TheRanker/Outlandish-Revelations/wiki/Workshop-to-Factory) takes you through Create, steam, electricity, and the later tiers.
 
 ## Exploration
 
-### `Overworld`
+- [Exploring the dimensions](https://github.com/TheRanker/Outlandish-Revelations/wiki/Exploring-the-Dimensions) explains why your first Nether portal might refuse you and what to bring when it finally opens.
+- [The Unfinished Promise](https://github.com/TheRanker/Outlandish-Revelations/wiki/The-Unfinished-Promise) shows how to take a request, find your way back, and tell a personal delivery from a shared questbook milestone.
+- [The Ranker’s relics](https://github.com/TheRanker/Outlandish-Revelations/wiki/The-Rankers-Relics) is the spoiler guide for recovering, awakening, and using the sword and ring.
 
-what to do in the Overworld
+[Playing together and getting help](https://github.com/TheRanker/Outlandish-Revelations/wiki/Playing-Together-and-Getting-Help) covers shared progress, server setup, and what to check when something feels stuck.
 
-### `The Nether`
-
-What to do in the Nether
-
-### `The End`
-
-What to do in the End
+[Download Outlandish Revelations on CurseForge](https://www.curseforge.com/minecraft/modpacks/outlandish-revelations)
